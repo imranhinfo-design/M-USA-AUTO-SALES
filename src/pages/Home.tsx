@@ -10,7 +10,7 @@ export default function Home() {
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section className="relative h-screen min-h-[700px] flex items-center justify-center overflow-hidden">
+      <section className="relative h-screen min-h-[700px] flex justify-center overflow-hidden pt-40">
         <div className="absolute inset-0 z-0">
           <img
             src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1920&q=80"
@@ -28,9 +28,6 @@ export default function Home() {
             transition={{ duration: 0.8 }}
             className="space-y-6"
           >
-            <span className="inline-block bg-brand-accent/20 backdrop-blur-md text-brand-accent px-6 py-2 rounded-full text-sm font-bold uppercase tracking-widest border border-brand-accent/30">
-              Premium Pre-Owned Vehicles
-            </span>
             <h1 className="text-5xl md:text-8xl font-serif font-bold text-white leading-[0.9] tracking-tighter">
               DRIVE YOUR <br />
               <span className="text-brand-accent italic">DREAM</span> TODAY
