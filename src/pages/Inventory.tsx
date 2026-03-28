@@ -30,7 +30,7 @@ export default function Inventory() {
   }, [searchQuery, selectedMake, sortBy]);
 
   return (
-    <div className="pt-32 pb-24 px-6 max-w-7xl mx-auto w-full min-h-screen">
+    <div className="pt-32 pb-24 px-4 sm:px-6 max-w-7xl mx-auto w-full min-h-screen">
       <div className="space-y-12">
         {/* Header */}
         <motion.div 

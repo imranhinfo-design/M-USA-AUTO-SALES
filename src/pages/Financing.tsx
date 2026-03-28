@@ -110,7 +110,7 @@ export default function Financing() {
                   <input
                     type="text"
                     required
-                    className="w-full px-6 py-4 bg-white/5 text-white rounded-2xl border-none focus:ring-2 focus:ring-brand-accent transition-all"
+                    className="w-full px-4 py-3 sm:px-6 sm:py-4 bg-white/5 text-white rounded-2xl border-none focus:ring-2 focus:ring-brand-accent transition-all placeholder:text-gray-500"
                     placeholder="John"
                     value={formData.firstName}
                     onChange={(e) => setFormData({ ...formData, firstName: e.target.value })}
@@ -121,7 +121,7 @@ export default function Financing() {
                   <input
                     type="text"
                     required
-                    className="w-full px-6 py-4 bg-white/5 text-white rounded-2xl border-none focus:ring-2 focus:ring-brand-accent transition-all"
+                    className="w-full px-4 py-3 sm:px-6 sm:py-4 bg-white/5 text-white rounded-2xl border-none focus:ring-2 focus:ring-brand-accent transition-all placeholder:text-gray-500"
                     placeholder="Doe"
                     value={formData.lastName}
                     onChange={(e) => setFormData({ ...formData, lastName: e.target.value })}
@@ -134,7 +134,7 @@ export default function Financing() {
                 <input
                   type="email"
                   required
-                  className="w-full px-6 py-4 bg-white/5 text-white rounded-2xl border-none focus:ring-2 focus:ring-brand-accent transition-all"
+                  className="w-full px-4 py-3 sm:px-6 sm:py-4 bg-white/5 text-white rounded-2xl border-none focus:ring-2 focus:ring-brand-accent transition-all placeholder:text-gray-500"
                   placeholder="john@example.com"
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
@@ -146,7 +146,7 @@ export default function Financing() {
                 <input
                   type="tel"
                   required
-                  className="w-full px-6 py-4 bg-white/5 text-white rounded-2xl border-none focus:ring-2 focus:ring-brand-accent transition-all"
+                  className="w-full px-4 py-3 sm:px-6 sm:py-4 bg-white/5 text-white rounded-2xl border-none focus:ring-2 focus:ring-brand-accent transition-all placeholder:text-gray-500"
                   placeholder="(555) 000-0000"
                   value={formData.phone}
                   onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
@@ -156,7 +156,7 @@ export default function Financing() {
               <div className="space-y-2">
                 <label className="text-xs font-bold uppercase tracking-widest text-gray-400">Estimated Credit Score</label>
                 <select
-                  className="w-full px-6 py-4 bg-white/5 text-white rounded-2xl border-none focus:ring-2 focus:ring-brand-accent transition-all appearance-none cursor-pointer"
+                  className="w-full px-4 py-3 sm:px-6 sm:py-4 bg-white/5 text-white rounded-2xl border-none focus:ring-2 focus:ring-brand-accent transition-all appearance-none cursor-pointer placeholder:text-gray-500"
                   value={formData.creditScore}
                   onChange={(e) => setFormData({ ...formData, creditScore: e.target.value })}
                 >

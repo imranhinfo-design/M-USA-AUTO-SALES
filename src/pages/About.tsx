@@ -4,7 +4,7 @@ import { COMPANY_INFO } from '../constants';
 
 export default function About() {
   return (
-    <div className="pt-32 pb-24 px-6 max-w-7xl mx-auto w-full min-h-screen">
+    <div className="pt-32 pb-24 px-4 sm:px-6 max-w-7xl mx-auto w-full min-h-screen">
       <div className="space-y-24">
         {/* Hero Section */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">

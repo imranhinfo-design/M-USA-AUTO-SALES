@@ -30,9 +30,9 @@
 }
 
 .btn-primary {
-  @apply bg-brand-ink text-white px-8 py-3 rounded-full font-medium transition-all hover:bg-brand-accent hover:scale-105 active:scale-95;
+  @apply bg-brand-accent text-brand-primary px-8 py-3 rounded-full font-medium transition-all hover:bg-white hover:scale-105 active:scale-95;
 }
 
 .btn-outline {
-  @apply border border-brand-ink px-8 py-3 rounded-full font-medium transition-all hover:bg-brand-ink hover:text-white active:scale-95;
+  @apply border border-brand-accent text-brand-accent px-8 py-3 rounded-full font-medium transition-all hover:bg-brand-accent hover:text-brand-primary active:scale-95;
 }

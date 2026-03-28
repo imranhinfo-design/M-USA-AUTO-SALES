@@ -107,7 +107,7 @@ export default function Contact() {
                 <input
                   type="text"
                   required
-                  className="w-full px-6 py-4 bg-white/5 rounded-2xl border border-white/10 focus:ring-2 focus:ring-brand-accent transition-all text-white"
+                  className="w-full px-4 py-3 sm:px-6 sm:py-4 bg-white/5 rounded-2xl border border-white/10 focus:ring-2 focus:ring-brand-accent transition-all text-white placeholder:text-gray-500"
                   placeholder="John Doe"
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
@@ -120,7 +120,7 @@ export default function Contact() {
                   <input
                     type="email"
                     required
-                    className="w-full px-6 py-4 bg-white/5 rounded-2xl border border-white/10 focus:ring-2 focus:ring-brand-accent transition-all text-white"
+                    className="w-full px-4 py-3 sm:px-6 sm:py-4 bg-white/5 rounded-2xl border border-white/10 focus:ring-2 focus:ring-brand-accent transition-all text-white placeholder:text-gray-500"
                     placeholder="john@example.com"
                     value={formData.email}
                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
@@ -131,7 +131,7 @@ export default function Contact() {
                   <input
                     type="tel"
                     required
-                    className="w-full px-6 py-4 bg-white/5 rounded-2xl border border-white/10 focus:ring-2 focus:ring-brand-accent transition-all text-white"
+                    className="w-full px-4 py-3 sm:px-6 sm:py-4 bg-white/5 rounded-2xl border border-white/10 focus:ring-2 focus:ring-brand-accent transition-all text-white placeholder:text-gray-500"
                     placeholder="(555) 000-0000"
                     value={formData.phone}
                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
@@ -142,7 +142,7 @@ export default function Contact() {
               <div className="space-y-2">
                 <label className="text-xs font-bold uppercase tracking-widest text-gray-500">Subject</label>
                 <select
-                  className="w-full px-6 py-4 bg-white/5 rounded-2xl border border-white/10 focus:ring-2 focus:ring-brand-accent transition-all text-white appearance-none cursor-pointer"
+                  className="w-full px-4 py-3 sm:px-6 sm:py-4 bg-white/5 rounded-2xl border border-white/10 focus:ring-2 focus:ring-brand-accent transition-all text-white appearance-none cursor-pointer placeholder:text-gray-500"
                   value={formData.subject}
                   onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                 >
