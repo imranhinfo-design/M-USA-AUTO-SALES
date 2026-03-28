@@ -1,0 +1,5 @@
+{
+  "name": "M USA Auto Sales",
+  "description": "Premium pre-owned vehicles in Haltom City, TX. Quality cars, easy financing, and exceptional service.",
+  "requestFramePermissions": ["geolocation"]
+}
