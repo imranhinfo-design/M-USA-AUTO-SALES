@@ -26,7 +26,7 @@ export default function Home() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="space-y-4"
+            className="space-y-6"
           >
             <span className="inline-block bg-brand-accent/20 backdrop-blur-md text-brand-accent px-6 py-2 rounded-full text-sm font-bold uppercase tracking-widest border border-brand-accent/30">
               Premium Pre-Owned Vehicles
@@ -112,7 +112,7 @@ export default function Home() {
       </section>
 
       {/* Featured Inventory */}
-      <section className="py-24 px-4 sm:px-6 max-w-7xl mx-auto w-full">
+      <section className="py-24 px-6 max-w-7xl mx-auto w-full">
         <div className="flex flex-col md:flex-row justify-between items-end gap-6 mb-16">
           <div className="space-y-4">
             <span className="text-brand-accent font-bold uppercase tracking-widest text-sm">Our Selection</span>
@@ -134,7 +134,7 @@ export default function Home() {
       </section>
 
       {/* Quick Financing Banner */}
-      <section className="py-12 px-4 sm:px-6">
+      <section className="py-12 px-6">
         <div className="max-w-7xl mx-auto bg-[#1a1a1a] rounded-[40px] p-8 md:p-12 border border-white/10 shadow-sm flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="flex items-center gap-6">
             <div className="bg-brand-accent/10 p-4 rounded-3xl">
